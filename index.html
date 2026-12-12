@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>Digital Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap nav"><a class="brand" href="index.html">ڈیجیٹل اسٹور</a></div></header>
+<main class="wrap">
+<section class="hero"><span class="eyebrow">DIGITAL PRODUCTS</span><h1 id="storeName">آپ کی ضرورت، ڈیجیٹل انداز میں</h1><p>قانونی طور پر فروخت کے لیے دستیاب ڈیجیٹل مصنوعات دیکھیں، تفصیل پڑھیں اور آسانی سے آرڈر کریں۔</p></section>
+<div id="notice" class="notice hidden"></div>
+<section><div class="section-head"><h2>دستیاب مصنوعات</h2><button class="btn ghost" id="reload">دوبارہ لوڈ کریں</button></div><div id="products" class="products"><div class="empty">مصنوعات لوڈ ہو رہی ہیں…</div></div></section>
+<section class="panel" style="margin-top:24px"><h2>منظور شدہ آرڈر ڈاؤن لوڈ کریں</h2><p class="muted">آرڈر جمع ہونے کے بعد ملی ہوئی آرڈر آئی ڈی اور وہی ای میل درج کریں۔ ڈاؤن لوڈ صرف ایڈمن کی منظوری کے بعد دستیاب ہوگا۔</p><form id="downloadForm"><label>آرڈر آئی ڈی</label><input id="downloadOrderId" required><label>آرڈر والی ای میل</label><input id="downloadEmail" type="email" required><button class="btn primary">ڈاؤن لوڈ لنک حاصل کریں</button></form><div id="downloadResult" class="notice hidden"></div></section>
+<section class="help"><h2>آرڈر کیسے کریں؟</h2><p>پروڈکٹ منتخب کریں، اپنی معلومات درج کریں، Easypaisa سے ادائیگی کریں اور رسید اپ لوڈ کریں۔ ایڈمن تصدیق کے بعد ڈاؤن لوڈ کی اجازت دے گا۔</p><p class="muted">صرف وہی ڈیجیٹل فائلیں فروخت کریں جن کے حقوق یا تقسیم کی اجازت آپ کے پاس ہو۔</p></section>
+<footer>© <span id="year"></span> Digital Store</footer>
+</main>
+<div id="orderModal" class="modal hidden"><div class="modal-card"><button class="x" id="closeModal">×</button><h2>آرڈر مکمل کریں</h2><p id="selectedProduct" class="muted"></p><div id="paymentInfo" class="payment"></div>
+<form id="orderForm"><input type="hidden" id="productId"><label>آپ کا نام *</label><input id="customerName" required maxlength="120"><label>ای میل (ڈاؤن لوڈ کے لیے ضروری) *</label><input id="customerEmail" type="email" required><label>موبائل نمبر</label><input id="customerPhone" inputmode="tel"><label>Easypaisa ٹرانزیکشن / حوالہ نمبر *</label><input id="paymentRef" required maxlength="120"><label>ادائیگی کی رسید (تصویر یا PDF، زیادہ سے زیادہ 5 MB) *</label><input id="receipt" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" required><button class="btn primary full" id="submitOrder">آرڈر جمع کریں</button></form><div id="orderResult" class="notice hidden"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
